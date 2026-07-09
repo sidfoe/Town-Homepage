@@ -1,0 +1,113 @@
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: #0a0a0a;
+}
+
+#header{
+    background-image: url("austin.jpg");
+    background-size: cover;
+
+    height: 400px;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    margin-bottom: 0px;
+}
+
+#title{
+    background-color: #abd2ff;
+    border-radius: 20px;
+    padding: 7px 12px;
+}
+
+#subtitle{
+    background-color: #2d69ad;
+    border-radius: 10px;
+    padding: 7px 12px;
+    
+    width: 450px;
+    
+    text-align: center;
+}
+
+#activites{
+    text-align: center;
+    background-color: #d0e8c5;
+    padding: 5px;
+    margin: 0;
+}
+
+#activites-list{
+     display: flex;
+     justify-content: space-between;
+}
+
+.activity{
+  padding: 5px;
+    
+}
+
+.activity-image{
+    width: 200px;
+    height: 150px;
+    border-radius: 20px;
+    background-size: cover;
+    margin: auto;
+}
+
+#bat-bridge-img{
+    background-image: url("batbridge1.jpg");
+}
+
+#barton-springs-img{
+    background-image: url("bartonsprings1.jpg");
+}
+
+#red-river-image{
+    background-image: url("redriver2.webp");
+}
+
+#bat-bridge-img:hover{
+    background-image: url("batbridge2.jpg");
+}
+
+#barton-springs-img:hover{
+    background-image: url("bartonsprings2.jpg");
+}
+
+#red-river-image:hover{
+    background-image: url("redriver1.webp");
+}
+
+#guide{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    width: 400px;
+    margin: 50px auto;
+    padding: 10px;
+    
+    background-color: #abd2ff;
+    border-radius: 20px
+}
+
+#guide-details{
+    text-align: center;
+    padding: 0 10px;
+}
+
+#profile-pic{
+    width: 150px;
+    height: fit-content;
+    border: 5px dotted #fee186;
+    border-radius: 100px;
+    margin: auto;
+    padding: 10px;
+}
+
+#disclaimer{
+    text-align: center;
+}
